@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Uploads & temp files
+uploads/
+*.tmp
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Catboost info (training artifacts, not needed for deployment)
+catboost_info/
+
+# Data files (large, not needed for deployment)
+kidney_disease.csv
+lpd.csv
